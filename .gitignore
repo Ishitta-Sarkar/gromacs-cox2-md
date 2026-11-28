@@ -1,0 +1,8 @@
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# scratch space created by run_all.sh
+work/
