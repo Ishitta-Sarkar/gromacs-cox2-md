@@ -1,0 +1,8 @@
+{
+  "frames_mine": 31,
+  "frames_gmx": 31,
+  "mean_mine": 3.0,
+  "mean_gmx": 3.0,
+  "identical_frames_fraction": 1.0,
+  "max_abs_difference": 0.0
+}

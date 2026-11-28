@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Molecular dynamics of the COX-2/celecoxib complex with GROMACS: a reproducible workflow"
+type: software
+authors:
+  - family-names: Sarkar
+    given-names: Ishitta
+    orcid: "https://orcid.org/0009-0008-1028-6010"
+    website: "https://ishitta-sarkar.github.io"
+repository-code: "https://github.com/Ishitta-Sarkar/gromacs-cox2-md"
+license: MIT
+date-released: 2026-11-29
+abstract: >-
+  A scripted GROMACS workflow for the murine COX-2/celecoxib complex (PDB 3LN1,
+  chain A), starting from an AutoDock Vina pose. It covers GAFF2/AM1-BCC ligand
+  parameters, solvation and ionisation, energy minimisation, NVT and NPT
+  equilibration, a short unrestrained production run, and analysis of RMSD,
+  RMSF, radius of gyration and ligand-protein hydrogen bonds.
+keywords:
+  - molecular dynamics
+  - GROMACS
+  - cyclooxygenase
+  - COX-2
+  - celecoxib
+  - protein-ligand complex
+  - GAFF2
+  - reproducible workflow

@@ -1,0 +1,35 @@
+{
+  "total_atoms": 68765,
+  "molecules": {
+    "Protein_chain_A": 1,
+    "CEL": 1,
+    "SOL": 19914,
+    "NA": 64,
+    "CL": 63
+  },
+  "protein_total_charge_e": -1.0,
+  "histidine_states": {
+    "HISD": 2,
+    "HISE": 13,
+    "HISH": 2
+  },
+  "disulfide_bonds": 5,
+  "minimisation": {
+    "steps_to_converge": 3246,
+    "max_force_kJ_mol_nm": 456.39993,
+    "potential_energy_kJ_mol": -1088464.6,
+    "force_tolerance_kJ_mol_nm": 500.0
+  },
+  "box_vectors_after_npt_nm": [
+    9.8871,
+    9.8871,
+    6.99124
+  ],
+  "equilibration_second_half_means": {
+    "nvt_temperature_second_half_mean": 299.9215082745098,
+    "nvt_pressure_second_half_mean": -317.7963651372549,
+    "npt_temperature_second_half_mean": 300.0991561881188,
+    "npt_pressure_second_half_mean": -3.1856353663366335,
+    "npt_density_second_half_mean": 1034.5581852376235
+  }
+}

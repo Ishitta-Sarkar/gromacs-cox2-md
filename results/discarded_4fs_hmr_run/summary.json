@@ -1,0 +1,13 @@
+{
+  "simulated_ps": 1006.56,
+  "time_step_ps": 0.004,
+  "lincs_warnings": 141,
+  "temperature_first_frame_K": 576.924561,
+  "temperature_mean_K": 302.9005961764705,
+  "temperature_sd_K": 27.430121121075054,
+  "temperature_sd_K_excluding_first_frame": 1.2687629939112346,
+  "conserved_energy_first_kJ_mol": -570052.625,
+  "conserved_energy_last_kJ_mol": -342526.125,
+  "conserved_energy_change_kJ_mol": 227526.5,
+  "conserved_energy_drift_per_ns_kJ_mol": 223771.8449402968
+}

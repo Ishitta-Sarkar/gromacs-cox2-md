@@ -1,0 +1,7 @@
+Initiating Steepest Descents
+Started Steepest Descents on rank 0 Sat Nov 28 20:49:11 2026
+Steepest Descents:
+Steepest Descents converged to Fmax < 500 in 3246 steps
+Potential Energy  = -1.0884646e+06
+Maximum force     =  4.5639993e+02 on atom 5336
+Norm of force     =  8.2398066e+00

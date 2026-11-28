@@ -1,0 +1,6 @@
+pair,role,frames,mean_dist_A,mean_angle_deg,occupancy
+ARG499:NH1 -> CEL:O1,protein_donor,21,3.037,159.298,0.677
+CEL:N3 -> GLN178:OE1,ligand_donor,16,2.935,156.283,0.516
+CEL:N3 -> LEU338:O,ligand_donor,16,2.880,162.677,0.516
+CEL:N3 -> SER339:O,ligand_donor,5,2.901,155.391,0.161
+PHE504:N -> CEL:O2,protein_donor,1,3.490,164.864,0.032

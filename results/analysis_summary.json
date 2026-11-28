@@ -1,0 +1,89 @@
+{
+  "production_ns": 0.3,
+  "frames": 31,
+  "frame_interval_ps": 10.0,
+  "backbone_rmsd_A": {
+    "mean": 0.9977486950331043,
+    "last": 1.177967714366277,
+    "max": 1.2093601597231227,
+    "mean_second_half": 1.064787990093531
+  },
+  "ligand_rmsd_protein_frame_A": {
+    "mean": 0.7121238962209888,
+    "max": 1.2546661867937337,
+    "mean_second_half": 0.7767870010031198
+  },
+  "ligand_rmsd_vs_crystal_A": {
+    "first": 0.8572134030878881,
+    "mean": 0.8566252451754363,
+    "max": 1.4671099821908842,
+    "last": 0.7232742658271815
+  },
+  "ligand_internal_rmsd_A_mean": 0.49392866352945947,
+  "rg_protein_A": {
+    "mean": 24.366969351154356,
+    "sd": 0.08841092645677856
+  },
+  "hbonds_mean_per_frame": 1.903225806451613,
+  "hbonds_frac_frames_with_any": 0.967741935483871,
+  "min_ligand_protein_distance_A": {
+    "min": 2.6485262700619785,
+    "max": 2.9833914072677556
+  },
+  "rmsf_calpha_A": {
+    "mean": 0.6070159468809814,
+    "max": 1.61943863575527,
+    "max_resid": 36
+  },
+  "contacts": {
+    "crystal_shell_residues": 20,
+    "crystal_shell_residues_with_occupancy_at_least_0.5": 17,
+    "residues_in_contact_but_not_in_crystal_shell": 4
+  },
+  "top_hbonds": [
+    {
+      "pair": "ARG499:NH1 -> CEL:O1",
+      "role": "protein_donor",
+      "frames": 21,
+      "mean_dist_A": 3.0374112452035154,
+      "mean_angle_deg": 159.29829304451917,
+      "occupancy": 0.6774193548387096
+    },
+    {
+      "pair": "CEL:N3 -> GLN178:OE1",
+      "role": "ligand_donor",
+      "frames": 16,
+      "mean_dist_A": 2.934650460261474,
+      "mean_angle_deg": 156.28347266161578,
+      "occupancy": 0.5161290322580645
+    },
+    {
+      "pair": "CEL:N3 -> LEU338:O",
+      "role": "ligand_donor",
+      "frames": 16,
+      "mean_dist_A": 2.8797030161946386,
+      "mean_angle_deg": 162.67708610524,
+      "occupancy": 0.5161290322580645
+    },
+    {
+      "pair": "CEL:N3 -> SER339:O",
+      "role": "ligand_donor",
+      "frames": 5,
+      "mean_dist_A": 2.90145547255126,
+      "mean_angle_deg": 155.3911790193541,
+      "occupancy": 0.16129032258064516
+    },
+    {
+      "pair": "PHE504:N -> CEL:O2",
+      "role": "protein_donor",
+      "frames": 1,
+      "mean_dist_A": 3.490285217962871,
+      "mean_angle_deg": 164.86389913816163,
+      "occupancy": 0.03225806451612903
+    }
+  ],
+  "backbone_rmsd_block_mean_sem_A": [
+    0.9917413943886653,
+    0.05859656395319209
+  ]
+}

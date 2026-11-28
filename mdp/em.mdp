@@ -1,0 +1,16 @@
+; Energy minimisation (steepest descent)
+integrator    = steep
+emtol         = 500.0
+emstep        = 0.001
+nsteps        = 50000
+nstenergy     = 100
+nstlog        = 100
+cutoff-scheme = Verlet
+nstlist       = 10
+pbc           = xyz
+coulombtype   = PME
+rcoulomb      = 1.0
+rvdw          = 1.0
+fourierspacing = 0.12
+constraints   = h-bonds
+constraint-algorithm = lincs
